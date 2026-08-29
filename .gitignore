@@ -1,0 +1,9 @@
+# workspace local do Obsidian (preferências de janela, cache) — o resto do .obsidian é versionável
+.obsidian/workspace*
+.obsidian/cache
+.obsidian/plugins/*/data.json
+
+.DS_Store
+Thumbs.db
+__pycache__/
+*.pyc
